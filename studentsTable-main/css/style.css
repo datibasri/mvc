@@ -1,0 +1,105 @@
+nav {
+    justify-content: space-evenly;
+    display: flex;
+    background-color: #007BFF;
+    border-radius: 50px;
+}
+nav h3 {
+    color: white;
+    margin:5px;
+    padding: 10px;
+    border-radius: 15px;    
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+nav h3:hover {
+    box-shadow: 0 0 15px 10px rgba(255, 255, 255, 0.8);
+    transform: scale(1.05);
+}
+nav h3 a {
+    color: white;
+    text-decoration: none; 
+}
+
+.input-container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 10px;
+}
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
+}
+input {
+    padding: 10px;
+    border-radius: 50px;
+    width: 150px;
+    margin-top: 15px;
+}
+.pNone {
+    display: none;
+    color: red;
+    font-size: 12px;
+}
+.pClass {
+    margin-top: 0px;
+    padding-top: 1px;
+    padding-left: 50px;
+    width: 150px;
+    color: red;
+}
+.h1X {
+    margin-bottom: -20px;
+}
+.jeka {
+    display: flex;
+    justify-content: space-between;
+    margin: 0px;
+}
+.class {
+    background-color: #F4F4F4;
+    width: 700px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    margin-left: 400px;
+}
+h3 {
+    margin-top: 5px;
+    color: rgb(2, 2, 2);
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+.button, .buttoPart1 {
+    padding: 12px 25px;
+    background-color: #FF5722;
+    border-radius: 50px;
+    color: white;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    border: none;
+    cursor: pointer;
+}
+.button:hover, .buttoPart1:hover {
+    background-color:#E64A19;
+}
+.divNone {
+    display: none;
+}
+table {
+    width: 60%;
+    border-collapse: collapse;
+}
+table, th, td {
+    border: 1px solid black;
+}
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #f2f2f2;
+}

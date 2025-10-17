@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>სტუდენტების ცხრილი</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <h3><a href="#">სტუდენტები</a></h3>
+        <h3><a href="#">წიგნები</a></h3>
+    </nav>
+
+    <div id="divTable">
+        <h1>სტუდენტების ცხრილი</h1>
+        <button class="button" id="button">დაამატე სტუდენტი</button>
+
+        <div id="div3" class="divNone">
+            <div class="jeka">
+                <h3>სტუდენტის დამატება</h3>
+                <h3 id="h1X" class="h1X">x</h3>
+            </div>
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <input id="studentName" type="text" placeholder="სახელი">
+                    <p class="pNone" id="pName">მაქსიმუმ 1-დან 6 სიმბოლო</p>
+                </div>
+                <div class="input-wrapper">
+                    <input id="studentLastName" type="text" placeholder="გვარი">
+                    <p class="pNone" id="pLastName">მაქსიმუმ 1-დან 11 სიმბოლო</p>
+                </div>
+                <div class="input-wrapper">
+                    <input id="studentAge" type="text" placeholder="ასაკი">
+                    <p class="pNone" id="pAge">მაქსიმუმ 1-დან 2 სიმბოლო</p>
+                </div>
+            </div>
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <input id="studentFaculty" type="text" placeholder="ფაკულტეტი">
+                    <p class="pNone" id="pFacult">მაქსიმუმ 1-დან 7 სიმბოლო</p>
+                </div>
+                <div class="input-wrapper">
+                    <input id="studentGPA" type="text" placeholder="GPA">
+                    <p class="pNone" id="pGpa">მაქსიმუმ 1-დან 2 სიმბოლო</p>
+                </div>
+            </div>
+            <button id="buttonAdd" class="buttoPart1">დაამატება</button>
+        </div>
+
+        <div id="divStudents" class="divNone">
+            <div class="jeka">
+                <h3>სტუდენტის რედაქტირება</h3>
+                <h3 id="divStudentsH1X" class="h1X">x</h3>
+            </div>
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <input id="studentNameEdit" type="text" placeholder="სახელი">
+                    <p class="pNone" id="pNameEdit">მაქსიმუმ 1-დან 6 სიმბოლო</p>
+                </div>
+                <div class="input-wrapper">
+                    <input id="studentLastNameEdit" type="text" placeholder="გვარი">
+                    <p class="pNone" id="pLastNameEdit">მაქსიმუმ 1-დან 11 სიმბოლო</p>
+                </div>
+                <div class="input-wrapper">
+                    <input id="studentAgeEdit" type="text" placeholder="ასაკი">
+                    <p class="pNone" id="pAgeEdit">მაქსიმუმ 1-დან 2 სიმბოლო</p>
+                </div>
+            </div>
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <input id="studentFacultyEdit" type="text" placeholder="ფაკულტეტი">
+                    <p class="pNone" id="pFacultEdit">მაქსიმუმ 1-დან 7 სიმბოლო</p>
+                </div>
+                <div class="input-wrapper">
+                    <input id="studentGPAEdit" type="text" placeholder="GPA">
+                    <p class="pNone" id="pGpaEdit">მაქსიმუმ 1-დან 2 სიმბოლო</p>
+                </div>
+            </div>
+            <button id="buttonAddEdit" class="buttoPart1">რედაქტირება</button>
+        </div>
+
+        <table id="table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>სახელი</th>
+                    <th>გვარი</th>
+                    <th>ასაკი</th>
+                    <th>ფაკულტეტი</th>
+                    <th>GPA</th>
+                    <th>მოქმედებები</th>
+                </tr>
+            </thead>
+            <tbody id="body"></tbody>
+        </table>
+    </div>
+
+    <script type="module" src="controller.js"></script>
+</body>
+</html>
+
+
